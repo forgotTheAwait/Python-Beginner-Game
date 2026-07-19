@@ -35,6 +35,10 @@ def dice_game():
         print(f"Bot  Score : {bot_score}")
         print("\n────────────────────\n")
         time.sleep(1)
+    if user_score > bot_score:
+        print("     You Won The Game  ")
+    elif user_score > bot_score:
+        print("     Bot Won The Game  ")
     print("Thanks For Playing")
     play_again = input("Do You Want To Play Again? [y/n] ").lower().strip()
     print()
