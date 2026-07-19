@@ -36,13 +36,15 @@ def dice_game():
         print("\n────────────────────\n")
         time.sleep(1)
     if user_score > bot_score:
-        print("     You Won The Game  ")
-    elif user_score > bot_score:
-        print("     Bot Won The Game  ")
+        print("You Won The Game! ")
+    elif bot_score > user_score:
+        print("Bot Won The Game! ")
+    else:
+        print("The Game Ended In A Tie! ")
     print("Thanks For Playing")
     play_again = input("Do You Want To Play Again? [y/n] ").lower().strip()
     print()
     if play_again == "y" or play_again == "":
-        dice_game()
         print("────────────────────")
+        dice_game()
 dice_game()
