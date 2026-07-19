@@ -1,6 +1,6 @@
 import random
 import time
-from dice_art import dice_ascii
+from .dice_art import dice_ascii
 
 def dice_game():
     bot_score = 0
@@ -47,4 +47,4 @@ def dice_game():
     if play_again == "y" or play_again == "":
         print("────────────────────")
         dice_game()
-dice_game()
+    return

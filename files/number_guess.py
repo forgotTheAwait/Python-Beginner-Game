@@ -35,5 +35,4 @@ def ng_game():
     play_again = input("-----Do You Want To Play Again? [y/n]-----").lower().strip()
     if play_again == "y":
         ng_game()
-if __name__ == "__main__":
-    ng_game()
+    return

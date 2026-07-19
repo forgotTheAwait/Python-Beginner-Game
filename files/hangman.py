@@ -1,4 +1,4 @@
-from hangman_storage import hangman_ascii, hangman_words
+from .hangman_storage import hangman_ascii, hangman_words
 import random
 
 
@@ -36,4 +36,4 @@ def hangman_game():
     play_again = input("     Play Again? [y/n] : ").lower().strip()
     if play_again == "y":
         hangman_game()
-hangman_game()
+    return
